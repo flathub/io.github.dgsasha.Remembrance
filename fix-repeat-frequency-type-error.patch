@@ -1,0 +1,23 @@
+--- a/src/browser/main_window.py
++++ b/src/browser/main_window.py
+@@ -269,17 +269,17 @@
+             if repeat_frequency == 1:
+                 type_name = _('minute')
+             else:
+-                type_name = repeat_frequency + ' ' + _('minutes')
++                type_name = str(repeat_frequency) + ' ' + _('minutes')
+         elif repeat_type == info.RepeatType.HOUR:
+             if repeat_frequency == 1:
+                 type_name = _('hour')
+             else:
+-                type_name = repeat_frequency + ' ' + _('hours')
++                type_name = str(repeat_frequency) + ' ' + _('hours')
+         elif repeat_type == info.RepeatType.DAY:
+             if repeat_frequency == 1:
+                 type_name = _('day')
+             else:
+-                type_name = repeat_frequency + ' ' + _('days')
++                type_name = str(repeat_frequency) + ' ' + _('days')
+         elif repeat_type == info.RepeatType.WEEK:
+             days = []
+             for day, flag in (

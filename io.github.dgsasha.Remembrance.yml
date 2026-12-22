@@ -46,4 +46,7 @@ modules:
       - type: archive
         url: https://github.com/dgsasha/remembrance/archive/refs/tags/v4.0.tar.gz
         sha256: b3410b1718a8a08d7adb962b66c74ef298d0ee1bcc87c4109701fb2bfcabb772
+      # Fixed upstream after v4.0, drop with the next release
+      - type: patch
+        path: fix-repeat-frequency-type-error.patch
 
